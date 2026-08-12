@@ -160,3 +160,42 @@ This project can be deployed on platforms such as:
 ## Author
 
 Developed as a CNN-based Waste Classification project using Flask and TensorFlow.
+
+## 🚀 Flask Web Application
+
+This Waste Classification CNN model has been deployed as a **Flask web application**.
+
+The application provides a user-friendly web interface where users can upload an image of waste and get the predicted waste category from the trained CNN model.
+
+### 
+Run the Application Locally
+
+1. Clone this repository.
+2. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Start the Flask application:
+
+```bash
+python app.py
+```
+
+4. Open the following URL in your browser:
+
+```text
+http://127.0.0.1:5000
+```
+
+### 🛠️ Technologies Used
+
+* Python
+* Flask
+* TensorFlow / Keras
+* Convolutional Neural Network (CNN)
+* HTML
+* CSS
+
+The Flask application serves as the web interface for the trained Waste Classification CNN model.
